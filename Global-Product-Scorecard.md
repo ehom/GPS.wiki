@@ -32,9 +32,9 @@ Sample questions for the QA Engineer
   * ex: Do you have test cases to validate formatting non-en_US locales? 
   * ...
 
-Current Bug Count
+**Current Bug Count**
 
-Bug Categories
+**Bug Categories**
 
 | Level 1 | Level 2 | Level 2+ |
 |--|--|--|
