@@ -6,4 +6,5 @@
 * [CMM](https://github.com/ehom/IUC/wiki/CMM)
 * [Global Product Scorecard](https://github.com/ehom/IUC/wiki/Global-Product-Scorecard)
 * [GPS Levels](https://github.com/ehom/IUC/wiki/GPS-Levels)
+* [Summary](https://github.com/ehom/GPS/wiki/Summary)
 * [References](https://github.com/ehom/GPS/wiki/References)
