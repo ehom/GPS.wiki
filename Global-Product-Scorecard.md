@@ -31,3 +31,13 @@ Sample questions for the QA Engineer
 * ex: Do you test your application with pseudo-localized builds?
 * ex: Do you have test cases to validate formatting non-en_US locales? 
 * ...
+
+* Current Bug Count
+* Bug Categories
+
+| Level 1 | Level 2 | Level 2+ |
+|--|--|--|
+| Character Support | Localizability | Bi-Di |
+| Functionality | Locale | Complex Scripts |
+| | Linguistics Support | |
+| | GUI | |
