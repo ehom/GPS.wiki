@@ -8,4 +8,4 @@ The GMM is a great idea but...
   * What is a “Level”?
   * Can they "game" or "cheat" the evaluation?
   
-Ultimately, can globalization be measured?
+Ultimately, **can globalization be measured?**
