@@ -1,4 +1,3 @@
-## References
 
 * [Capability Maturity Model](http://en.wikipedia.org/wiki/Capability_Maturity_Model)
 * [Internationalization Assessment Tool](https://sites.google.com/site/globalizationassessment/)
