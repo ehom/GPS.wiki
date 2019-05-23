@@ -26,14 +26,15 @@ Measuring the level of i18n maturity (according to the GMM)
 
 Sample questions for the QA Engineer
 
-* Can you prove your product does ...
-* ex: Do you have test cases for non-ASCII data that contains 2 to 4 byte UTF-8 characters?
-* ex: Do you test your application with pseudo-localized builds?
-* ex: Do you have test cases to validate formatting non-en_US locales? 
-* ...
+  * Can you prove your product does ...
+  * ex: Do you have test cases for non-ASCII data that contains 2 to 4 byte UTF-8 characters?
+  * ex: Do you test your application with pseudo-localized builds?
+  * ex: Do you have test cases to validate formatting non-en_US locales? 
+  * ...
 
-* Current Bug Count
-* Bug Categories
+Current Bug Count
+
+Bug Categories
 
 | Level 1 | Level 2 | Level 2+ |
 |--|--|--|
