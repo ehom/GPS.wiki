@@ -42,3 +42,18 @@ The GPS at PayPal is composed of three measures: the level of i18n maturity acco
 * Teams not practicing i18n
 * No data on progress (?)
 * Find out about issues from International QA or customer issues on live sites
+
+## Topics – (what we’re going to talk about)
+
+_Intended Audience_:
+
+* New to Globalization (i18n + L10n)
+* Project Managers
+* Curious about G11n Process 
+
+_Topics_:
+
+* G11n Maturity Model (GMM)
+* Global Product Scorecard (GPS)
+* Success Stories
+* Future Directions
