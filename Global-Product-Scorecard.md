@@ -14,10 +14,20 @@
 
 Measuring the level of i18n maturity (according to the GMM)
 
-G11n Champion on the Development Team
+#### G11n Champion on the Development Team
 
 * Sample Questions
-* Did you attend training?
-* Did you follow the i18n Best Practices?
-* Does your product do...?
+  * Did you attend training?
+  * Did you follow the i18n Best Practices?
+  * Does your product do...?
+  * ...
+
+### G11n Quality Score
+
+Sample questions for the QA Engineer
+
+* Can you prove your product does ...
+* ex: Do you have test cases for non-ASCII data that contains 2 to 4 byte UTF-8 characters?
+* ex: Do you test your application with pseudo-localized builds?
+* ex: Do you have test cases to validate formatting non-en_US locales? 
 * ...
