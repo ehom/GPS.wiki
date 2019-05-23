@@ -1,4 +1,5 @@
 * [Using GPS to Track your Position and Trajectory](https://github.com/ehom/IUC/wiki/Using-GPS-to-Track-your-Position-and-Trajectory)
 * [Globalization Maturity Model](https://github.com/ehom/IUC/wiki/Globalization-Maturity-Model)
 * [GMM Topic Areas](https://github.com/ehom/IUC/wiki/GMM-Topic-Areas)
+* [GMM Measures](https://github.com/ehom/IUC/wiki/GMM-Measures-%E2%80%93-first-DRAFT)
 * [Global Product Scorecard](https://github.com/ehom/IUC/wiki/Global-Product-Scorecard)
