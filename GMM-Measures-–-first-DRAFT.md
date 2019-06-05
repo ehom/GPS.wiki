@@ -9,5 +9,5 @@
 * G11n functional design review
 * G11n Training modules completed
 * G11n Champion Certification
-* I18n Static Code Analysis
+* i18n Static Code Analysis
 * G11n Code Review
